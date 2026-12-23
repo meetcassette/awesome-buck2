@@ -51,6 +51,7 @@
 
 ## Articles
 
+- [Inside Meta's Open Source Build System](https://softwareengineeringdaily.com/podcasts/inside-metas-open-source-build-system/) - A great podcast introducing buck2 and several of its concepts (Dec 2026)
 - [Build Systems a la Carte](https://www.microsoft.com/en-us/research/wp-content/uploads/2018/03/build-systems-final.pdf) - Academic framework for understanding and comparing build systems.
 - [Buck2: Open-source Large-scale Build System](https://www.tweag.io/blog/2023-07-06-buck2/) - Overview of Buck2's architecture and initial open-source release.
 - [Integrating Nix and Buck2](https://www.tweag.io/blog/2025-07-31-buck2-nix/) - Approach to handling non-hermetic dependencies in local Buck2 builds with Nix.
